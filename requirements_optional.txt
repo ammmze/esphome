@@ -1,2 +1,2 @@
 pillow>4.0.0
-cryptography>=2.0.0,<4
+cryptography>=51.0.1,<52
